@@ -10970,6 +10970,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21142954761",
       "year": 2026
+    },
+    {
+      "date": "2026-11-29",
+      "hour": 19,
+      "name": "Zwift - \u4e24\u4e2a\u5c0f\u65f6\u53f0\u5b50\u80fd\u64e4\u4e00\u5783\u573e\u6876\u9f3b\u6d95 \ud83d\ude02",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21166843629",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -20055,6 +20064,15 @@
           "distance": 21088.5,
           "elevation_gain": 12.0,
           "moving_time": 2067.0
+        },
+        "2026-11-29": {
+          "activity_ids": [
+            "21166843629"
+          ],
+          "count": 1,
+          "distance": 66048.4,
+          "elevation_gain": 789.0,
+          "moving_time": 7944.0
         }
       },
       "Walk": {
@@ -20097,7 +20115,7 @@
       }
     }
   },
-  "generated_at": "2026-11-28T22:01:14.433857+00:00",
+  "generated_at": "2026-11-29T22:01:16.626058+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/117791316",
   "repo": "Coder-ZJQ/jqz3workout",

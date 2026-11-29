@@ -15845,5 +15845,18 @@
     "start_date_local": "2026-11-27T21:11:27Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 66048.4,
+    "elevation_gain": 789.0,
+    "id": "21166843629",
+    "moving_time": 7944.0,
+    "name": "Zwift - \u4e24\u4e2a\u5c0f\u65f6\u53f0\u5b50\u80fd\u64e4\u4e00\u5783\u573e\u6876\u9f3b\u6d95 \ud83d\ude02",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-11-29T19:38:40Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
