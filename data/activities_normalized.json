@@ -15858,5 +15858,18 @@
     "start_date_local": "2026-11-29T19:38:40Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-01",
+    "distance": 72632.5,
+    "elevation_gain": 307.0,
+    "id": "21185635085",
+    "moving_time": 9039.0,
+    "name": "\u203c\ufe0f \u8def\u9a91\u8fd8\u662f\u592a\u5371\u9669\u4e86\uff08\u7206\u80ce\u65ad\u9501\u7247\u8131\u8e0f\uff09 \ud83c\udf1e",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-01T12:58:26Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
