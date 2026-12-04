@@ -15884,5 +15884,31 @@
     "start_date_local": "2026-12-02T17:43:28Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 60559.6,
+    "elevation_gain": 212.0,
+    "id": "21222838384",
+    "moving_time": 5514.0,
+    "name": "Zwift - Ring Leader in Watopia (1.5h LSD) \ud83d\udca6",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-04T14:04:04Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-04",
+    "distance": 24760.4,
+    "elevation_gain": 396.0,
+    "id": "21224567409",
+    "moving_time": 2286.0,
+    "name": "Zwift - \u8bd5\u4e0b\u8d85\u7ea7\u5154\u5b50 121 \u51ac\u8bad\u8282 W1 \u8d5b\u6bb5 \ud83d\udc30",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-04T18:43:07Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
