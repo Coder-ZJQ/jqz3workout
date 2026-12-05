@@ -11015,6 +11015,33 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21224567409",
       "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 9,
+      "name": "Zwift - \u5237\u56fe\u70ed\u4e2a\u8eab \ud83e\udd27",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21232453273",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 10,
+      "name": "Zwift - Elevation Evaluation in Watopia\uff08\u8d85\u7ea7\u5154\u5b50 121 \u51ac\u8bad\u8282\uff09",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21232652282",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-05",
+      "hour": 14,
+      "name": "\ud83c\udf07 \u53bb\u6d77\u8fb9\u8ffd\u665a\u971e\u7ed3\u679c\u4e91\u592a\u539a \ud83c\udf25\ufe0f",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21234196834",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -19387,6 +19414,15 @@
           "distance": 99004.7,
           "elevation_gain": 356.0,
           "moving_time": 10420.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21234196834"
+          ],
+          "count": 1,
+          "distance": 54001.4,
+          "elevation_gain": 203.0,
+          "moving_time": 6333.0
         }
       },
       "VirtualRide": {
@@ -20137,6 +20173,16 @@
           "distance": 85320.0,
           "elevation_gain": 608.0,
           "moving_time": 7800.0
+        },
+        "2026-12-05": {
+          "activity_ids": [
+            "21232453273",
+            "21232652282"
+          ],
+          "count": 2,
+          "distance": 33502.8,
+          "elevation_gain": 426.0,
+          "moving_time": 3253.0
         }
       },
       "Walk": {
@@ -20179,7 +20225,7 @@
       }
     }
   },
-  "generated_at": "2026-12-04T22:19:58.153693+00:00",
+  "generated_at": "2026-12-05T22:09:23.082962+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/117791316",
   "repo": "Coder-ZJQ/jqz3workout",

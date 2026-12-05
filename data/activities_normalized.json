@@ -15910,5 +15910,44 @@
     "start_date_local": "2026-12-04T18:43:07Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 8708.0,
+    "elevation_gain": 30.0,
+    "id": "21232453273",
+    "moving_time": 922.0,
+    "name": "Zwift - \u5237\u56fe\u70ed\u4e2a\u8eab \ud83e\udd27",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-05T09:58:44Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 24794.8,
+    "elevation_gain": 396.0,
+    "id": "21232652282",
+    "moving_time": 2331.0,
+    "name": "Zwift - Elevation Evaluation in Watopia\uff08\u8d85\u7ea7\u5154\u5b50 121 \u51ac\u8bad\u8282\uff09",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-05T10:16:30Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-05",
+    "distance": 54001.4,
+    "elevation_gain": 203.0,
+    "id": "21234196834",
+    "moving_time": 6333.0,
+    "name": "\ud83c\udf07 \u53bb\u6d77\u8fb9\u8ffd\u665a\u971e\u7ed3\u679c\u4e91\u592a\u539a \ud83c\udf25\ufe0f",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-05T14:59:08Z",
+    "type": "Ride",
+    "year": 2026
   }
 ]
