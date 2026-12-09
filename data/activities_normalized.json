@@ -15962,5 +15962,18 @@
     "start_date_local": "2026-12-07T15:09:50Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-08",
+    "distance": 154807.0,
+    "elevation_gain": 0.0,
+    "id": "21271134440",
+    "moving_time": 14401.0,
+    "name": "Zwift - The Watopia 150! in Watopia (4h LSD) \u26a1\ufe0f",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-08T13:24:07Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

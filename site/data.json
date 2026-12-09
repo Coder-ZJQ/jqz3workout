@@ -11051,6 +11051,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21258121021",
       "year": 2026
+    },
+    {
+      "date": "2026-12-08",
+      "hour": 13,
+      "name": "Zwift - The Watopia 150! in Watopia (4h LSD) \u26a1\ufe0f",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21271134440",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -20201,6 +20210,15 @@
           "distance": 82120.3,
           "elevation_gain": 126.0,
           "moving_time": 7267.0
+        },
+        "2026-12-08": {
+          "activity_ids": [
+            "21271134440"
+          ],
+          "count": 1,
+          "distance": 154807.0,
+          "elevation_gain": 0.0,
+          "moving_time": 14401.0
         }
       },
       "Walk": {
@@ -20243,7 +20261,7 @@
       }
     }
   },
-  "generated_at": "2026-12-08T03:59:10.728486+00:00",
+  "generated_at": "2026-12-09T01:09:49.044840+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/117791316",
   "repo": "Coder-ZJQ/jqz3workout",
