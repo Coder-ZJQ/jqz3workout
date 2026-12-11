@@ -15975,5 +15975,18 @@
     "start_date_local": "2026-12-08T13:24:07Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-10",
+    "distance": 70812.9,
+    "elevation_gain": 447.0,
+    "id": "21297289073",
+    "moving_time": 6425.0,
+    "name": "Zwift - 3x15 FTP Intervals",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-10T19:48:35Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]

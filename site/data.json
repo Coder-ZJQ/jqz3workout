@@ -11060,6 +11060,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21271134440",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 19,
+      "name": "Zwift - 3x15 FTP Intervals",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21297289073",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -20219,6 +20228,15 @@
           "distance": 154807.0,
           "elevation_gain": 0.0,
           "moving_time": 14401.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21297289073"
+          ],
+          "count": 1,
+          "distance": 70812.9,
+          "elevation_gain": 447.0,
+          "moving_time": 6425.0
         }
       },
       "Walk": {
@@ -20261,7 +20279,7 @@
       }
     }
   },
-  "generated_at": "2026-12-10T05:28:30.446605+00:00",
+  "generated_at": "2026-12-11T07:27:57.069542+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/117791316",
   "repo": "Coder-ZJQ/jqz3workout",
