@@ -11069,6 +11069,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21297289073",
       "year": 2026
+    },
+    {
+      "date": "2026-12-12",
+      "hour": 12,
+      "name": "\u5348\u95f4\u9a91\u884c",
+      "subtype": "Ride",
+      "type": "Ride",
+      "url": "https://www.strava.com/activities/21315638234",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -19450,6 +19459,15 @@
           "distance": 54001.4,
           "elevation_gain": 203.0,
           "moving_time": 6333.0
+        },
+        "2026-12-12": {
+          "activity_ids": [
+            "21315638234"
+          ],
+          "count": 1,
+          "distance": 40470.4,
+          "elevation_gain": 869.0,
+          "moving_time": 6016.0
         }
       },
       "VirtualRide": {
@@ -20279,7 +20297,7 @@
       }
     }
   },
-  "generated_at": "2026-12-11T07:27:57.069542+00:00",
+  "generated_at": "2026-12-12T07:23:52.949925+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/117791316",
   "repo": "Coder-ZJQ/jqz3workout",
