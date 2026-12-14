@@ -16014,5 +16014,31 @@
     "start_date_local": "2026-12-12T12:55:28Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 49418.1,
+    "elevation_gain": 257.0,
+    "id": "21331365207",
+    "moving_time": 4831.0,
+    "name": "Zwift - Island Interlude in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-13T19:30:31Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-13",
+    "distance": 21118.0,
+    "elevation_gain": 106.0,
+    "id": "21332270568",
+    "moving_time": 2024.0,
+    "name": "Zwift - California Dreamin' in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-13T21:31:45Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
