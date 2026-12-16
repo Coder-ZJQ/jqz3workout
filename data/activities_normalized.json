@@ -16053,5 +16053,18 @@
     "start_date_local": "2026-12-15T19:29:25Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 56249.0,
+    "elevation_gain": 531.0,
+    "id": "21365291471",
+    "moving_time": 5359.0,
+    "name": "Zwift - Threshold Capacity",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-16T18:43:11Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
