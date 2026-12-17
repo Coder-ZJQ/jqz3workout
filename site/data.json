@@ -11123,6 +11123,15 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21365291471",
       "year": 2026
+    },
+    {
+      "date": "2026-12-17",
+      "hour": 19,
+      "name": "Zwift - California Roll in Watopia (2h LSD)",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21377352744",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -20329,6 +20338,15 @@
           "distance": 56249.0,
           "elevation_gain": 531.0,
           "moving_time": 5359.0
+        },
+        "2026-12-17": {
+          "activity_ids": [
+            "21377352744"
+          ],
+          "count": 1,
+          "distance": 85605.0,
+          "elevation_gain": 302.0,
+          "moving_time": 7679.0
         }
       },
       "Walk": {
@@ -20371,7 +20389,7 @@
       }
     }
   },
-  "generated_at": "2026-12-16T22:29:57.468282+00:00",
+  "generated_at": "2026-12-17T19:30:51.173678+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/117791316",
   "repo": "Coder-ZJQ/jqz3workout",

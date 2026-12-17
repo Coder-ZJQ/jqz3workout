@@ -16066,5 +16066,18 @@
     "start_date_local": "2026-12-16T18:43:11Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 85605.0,
+    "elevation_gain": 302.0,
+    "id": "21377352744",
+    "moving_time": 7679.0,
+    "name": "Zwift - California Roll in Watopia (2h LSD)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-17T19:18:16Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
