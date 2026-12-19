@@ -11141,6 +11141,33 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21388014220",
       "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 9,
+      "name": "Zwift - \u70ed\u4e2a\u8eab\u987a\u4fbf\u5237\u5f20\u56fe \ud83e\udd2a",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21393940722",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 10,
+      "name": "Zwift - \u8d85\u7ea7\u5154\u5b50\u51ac\u8bad\u8282 W3 \u8d5b\u6bb5 Mountain Route",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21394166314",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-19",
+      "hour": 19,
+      "name": "Zwift - 6 x 4 Min Lightning Laps in Watopia (2h LSD)",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21398828933",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -20365,6 +20392,17 @@
           "distance": 30321.3,
           "elevation_gain": 679.0,
           "moving_time": 3699.0
+        },
+        "2026-12-19": {
+          "activity_ids": [
+            "21393940722",
+            "21394166314",
+            "21398828933"
+          ],
+          "count": 3,
+          "distance": 131439.2,
+          "elevation_gain": 712.0,
+          "moving_time": 11813.0
         }
       },
       "Walk": {
@@ -20407,7 +20445,7 @@
       }
     }
   },
-  "generated_at": "2026-12-18T19:28:40.582705+00:00",
+  "generated_at": "2026-12-19T19:00:23.347237+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/117791316",
   "repo": "Coder-ZJQ/jqz3workout",

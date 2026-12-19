@@ -16092,5 +16092,44 @@
     "start_date_local": "2026-12-18T20:24:20Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 10591.4,
+    "elevation_gain": 12.0,
+    "id": "21393940722",
+    "moving_time": 992.0,
+    "name": "Zwift - \u70ed\u4e2a\u8eab\u987a\u4fbf\u5237\u5f20\u56fe \ud83e\udd2a",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-19T09:52:48Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 31062.9,
+    "elevation_gain": 682.0,
+    "id": "21394166314",
+    "moving_time": 3017.0,
+    "name": "Zwift - \u8d85\u7ea7\u5154\u5b50\u51ac\u8bad\u8282 W3 \u8d5b\u6bb5 Mountain Route",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-19T10:12:13Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-19",
+    "distance": 89784.9,
+    "elevation_gain": 18.0,
+    "id": "21398828933",
+    "moving_time": 7804.0,
+    "name": "Zwift - 6 x 4 Min Lightning Laps in Watopia (2h LSD)",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-19T19:34:07Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
