@@ -11168,6 +11168,51 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21398828933",
       "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 19,
+      "name": "Zwift - Laps, Camera, Traction in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21408753285",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 19,
+      "name": "Zwift - Molten Momentum in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21409249816",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 20,
+      "name": "Zwift - Crit Cross in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21409586476",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 20,
+      "name": "Zwift - Seafoam Circuit in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21409666465",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-20",
+      "hour": 21,
+      "name": "Zwift - 1 x 4 Min Lightning Lap in Watopia",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21410312766",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -20403,6 +20448,19 @@
           "distance": 131439.2,
           "elevation_gain": 712.0,
           "moving_time": 11813.0
+        },
+        "2026-12-20": {
+          "activity_ids": [
+            "21408753285",
+            "21409249816",
+            "21409586476",
+            "21409666465",
+            "21410312766"
+          ],
+          "count": 5,
+          "distance": 95849.70000000001,
+          "elevation_gain": 493.0,
+          "moving_time": 8911.0
         }
       },
       "Walk": {
@@ -20445,7 +20503,7 @@
       }
     }
   },
-  "generated_at": "2026-12-19T19:00:23.347237+00:00",
+  "generated_at": "2026-12-20T19:01:50.738733+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/117791316",
   "repo": "Coder-ZJQ/jqz3workout",

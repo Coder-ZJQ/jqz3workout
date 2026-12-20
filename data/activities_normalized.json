@@ -16131,5 +16131,70 @@
     "start_date_local": "2026-12-19T19:34:07Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 25940.7,
+    "elevation_gain": 204.0,
+    "id": "21408753285",
+    "moving_time": 2574.0,
+    "name": "Zwift - Laps, Camera, Traction in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T19:05:02Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 21386.9,
+    "elevation_gain": 211.0,
+    "id": "21409249816",
+    "moving_time": 2076.0,
+    "name": "Zwift - Molten Momentum in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T19:49:05Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 14093.4,
+    "elevation_gain": 40.0,
+    "id": "21409586476",
+    "moving_time": 1230.0,
+    "name": "Zwift - Crit Cross in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T20:30:32Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 3697.7,
+    "elevation_gain": 20.0,
+    "id": "21409666465",
+    "moving_time": 348.0,
+    "name": "Zwift - Seafoam Circuit in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T20:51:57Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-20",
+    "distance": 30731.0,
+    "elevation_gain": 18.0,
+    "id": "21410312766",
+    "moving_time": 2683.0,
+    "name": "Zwift - 1 x 4 Min Lightning Lap in Watopia",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-20T21:08:26Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
