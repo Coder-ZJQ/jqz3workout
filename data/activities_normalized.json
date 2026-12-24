@@ -16235,5 +16235,18 @@
     "start_date_local": "2026-12-23T05:51:26Z",
     "type": "Ride",
     "year": 2026
+  },
+  {
+    "date": "2026-12-24",
+    "distance": 89189.6,
+    "elevation_gain": 138.0,
+    "id": "21454701881",
+    "moving_time": 7886.0,
+    "name": "Zwift - \u6709\u4e86\u95ea\u7535\u56fe\u540e\u597d\u4e45\u6ca1\u9a91\u6c99\u6f20\u4e86(2h LSD) \ud83c\udfdc\ufe0f",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-24T19:09:30Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
