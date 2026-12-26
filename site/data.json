@@ -11249,6 +11249,69 @@
       "type": "VirtualRide",
       "url": "https://www.strava.com/activities/21454701881",
       "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 19,
+      "name": "MyWhoosh - Old Town Sprint",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21472381521",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 19,
+      "name": "MyWhoosh - Limmat Loop",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21472832559",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 20,
+      "name": "MyWhoosh - Old Town Sprint",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21473057677",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 20,
+      "name": "MyWhoosh - Old Town Sprint",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21473217425",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 21,
+      "name": "MyWhoosh - Seeblick Spin",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21473342645",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 21,
+      "name": "MyWhoosh - Zombie Escape (Easy) | Hudayriyat Arcade Mode",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21473595808",
+      "year": 2026
+    },
+    {
+      "date": "2026-12-26",
+      "hour": 21,
+      "name": "MyWhoosh - Heart of Switzerland",
+      "subtype": "VirtualRide",
+      "type": "VirtualRide",
+      "url": "https://www.strava.com/activities/21474193354",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -20525,6 +20588,21 @@
           "distance": 89189.6,
           "elevation_gain": 138.0,
           "moving_time": 7886.0
+        },
+        "2026-12-26": {
+          "activity_ids": [
+            "21472381521",
+            "21472832559",
+            "21473057677",
+            "21473217425",
+            "21473342645",
+            "21473595808",
+            "21474193354"
+          ],
+          "count": 7,
+          "distance": 73210.90000000001,
+          "elevation_gain": 333.0,
+          "moving_time": 8023.0
         }
       },
       "Walk": {
@@ -20567,7 +20645,7 @@
       }
     }
   },
-  "generated_at": "2026-12-25T20:24:34.240015+00:00",
+  "generated_at": "2026-12-26T19:16:44.489901+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/117791316",
   "repo": "Coder-ZJQ/jqz3workout",
