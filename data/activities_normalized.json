@@ -16339,5 +16339,31 @@
     "start_date_local": "2026-12-26T21:36:18Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 20588.9,
+    "elevation_gain": 166.0,
+    "id": "21481029012",
+    "moving_time": 2079.0,
+    "name": "MyWhoosh - Stage 1: Specialized Mission",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-27T14:30:00Z",
+    "type": "VirtualRide",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-27",
+    "distance": 35952.9,
+    "elevation_gain": 128.0,
+    "id": "21481279976",
+    "moving_time": 3610.0,
+    "name": "MyWhoosh - Levant Tour",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-27T15:05:37Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
