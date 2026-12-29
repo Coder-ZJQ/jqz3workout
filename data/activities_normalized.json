@@ -16365,5 +16365,31 @@
     "start_date_local": "2026-12-27T15:05:37Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 75886.3,
+    "elevation_gain": 1031.0,
+    "id": "21494908851",
+    "moving_time": 10423.0,
+    "name": "\ud83d\ude0b \u4e5f\u662f\u603b\u7ed3\u4e0a\u4e86 \u2601\ufe0f",
+    "raw_activity_type": "Ride",
+    "raw_type": "Ride",
+    "start_date_local": "2026-12-28T13:44:01Z",
+    "type": "Ride",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 25693.6,
+    "elevation_gain": 372.0,
+    "id": "21496614597",
+    "moving_time": 2739.0,
+    "name": "MyWhoosh - Stage 2: Specialized Mission",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2026-12-28T20:30:00Z",
+    "type": "VirtualRide",
+    "year": 2026
   }
 ]
