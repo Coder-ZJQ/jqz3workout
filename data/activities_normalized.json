@@ -16456,5 +16456,18 @@
     "start_date_local": "2026-12-31T16:22:45Z",
     "type": "VirtualRide",
     "year": 2026
+  },
+  {
+    "date": "2027-01-01",
+    "distance": 6470.0,
+    "elevation_gain": 40.0,
+    "id": "21543936811",
+    "moving_time": 543.0,
+    "name": "Zwift - Glen Etive in Video",
+    "raw_activity_type": "VirtualRide",
+    "raw_type": "VirtualRide",
+    "start_date_local": "2027-01-01T20:01:47Z",
+    "type": "VirtualRide",
+    "year": 2027
   }
 ]
